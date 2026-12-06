@@ -1,0 +1,54 @@
+[window]
+opacity = 1.0
+
+[font]
+size = 10.7
+
+[font.normal]
+family = "Iosevka Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "Iosevka Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "Iosevka Nerd Font"
+style = "Italic"
+
+[font.bold_italic]
+family = "Iosevka Nerd Font"
+style = "Bold Italic"
+
+[colors.primary]
+background = "#000000"
+foreground = "#E8DCC8"
+
+[colors.cursor]
+text = "#000000"
+cursor = "#D9A66C"
+
+[colors.selection]
+text = "#E8DCC8"
+background = "#49382B"
+
+[colors.normal]
+black   = "#24201C"
+red     = "#C87962"
+green   = "#A7A878"
+yellow  = "#D6AC72"
+blue    = "#8499A2"
+magenta = "#B58A9C"
+cyan    = "#8EAAA0"
+white   = "#D8CBB8"
+
+[colors.bright]
+black   = "#756B60"
+red     = "#E08A70"
+green   = "#BBC08A"
+yellow  = "#EBC184"
+blue    = "#9EB3BC"
+magenta = "#CBA0B1"
+cyan    = "#A8C2B7"
+white   = "#F3E8D6"
+
